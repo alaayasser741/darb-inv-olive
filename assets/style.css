@@ -47,8 +47,7 @@ a{color:inherit}
 }
 
 
-@font-face{font-family:'Aref Ruqaa';src:url('../fonts/aref-ruqaa-400.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:'Aref Ruqaa';src:url('../fonts/aref-ruqaa-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Katibeh';src:url('../fonts/katibeh.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Almarai';src:url('../fonts/almarai-400.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Almarai';src:url('../fonts/almarai-700.woff2') format('woff2');font-weight:700;font-display:swap}
 
@@ -89,12 +88,12 @@ body{
   padding-right:.42em; margin:.15em 0 .1em; position:relative; z-index:1;
 }
 .names{
-  font-family:'Aref Ruqaa',serif; font-weight:700; line-height:1.06;
+  font-family:'Katibeh',serif; font-weight:400; line-height:1.16; padding:.06em 0;
   font-size:clamp(4.4rem,21vw,6.6rem); color:var(--olive-d);
   display:flex; flex-direction:column; align-items:center; margin:.1em 0 .05em; position:relative; z-index:1;
 }
 .names .amp{
-  font-family:'Aref Ruqaa',serif; font-weight:400; font-size:.34em; color:var(--olive);
+  font-family:'Katibeh',serif; font-weight:400; font-size:.34em; color:var(--olive);
   line-height:1; margin:.04em 0 .02em;
 }
 .hr{width:min(9rem,50%); height:1px; margin:.4rem auto 1rem; background:rgba(109,123,75,.35); position:relative; z-index:1}
@@ -115,7 +114,7 @@ body{
 .hero{max-width:36rem; margin:0 auto; text-align:center}
 .bism{font-size:clamp(.82rem,3.3vw,.95rem); color:var(--muted)}
 .hero__names{
-  font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(2.4rem,11vw,3.6rem);
+  font-family:'Katibeh',serif; font-weight:400; font-size:clamp(2.4rem,11vw,3.6rem); padding:.06em 0;
   color:var(--olive-d); line-height:1.1; margin:.4em 0 .15em;
   display:flex; align-items:center; justify-content:center; gap:.08em; flex-wrap:wrap;
 }
@@ -132,7 +131,7 @@ body{
   font-family:'Almarai',sans-serif; font-size:.74rem; letter-spacing:.38em; color:var(--olive);
   padding-right:.38em; margin-bottom:.8em;
 }
-.day{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(1.9rem,8vw,2.6rem); color:var(--olive-d); line-height:1.3}
+.day{font-family:'Katibeh',serif; font-weight:400; font-size:clamp(1.9rem,8vw,2.6rem); color:var(--olive-d); line-height:1.3}
 .day--sm{font-size:clamp(1.6rem,6.6vw,2.1rem)}
 .fulldate{font-size:clamp(1rem,4vw,1.15rem)}
 .small{font-size:.92rem; color:var(--muted)}
@@ -149,7 +148,7 @@ body{
   line-height:1.1; color:var(--olive-d); font-variant-numeric:tabular-nums;
 }
 .count__cell small{font-size:.68rem; color:var(--muted); letter-spacing:.06em}
-.count__done{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:clamp(1.6rem,7vw,2.2rem); color:var(--olive-d)}
+.count__done{font-family:'Katibeh',serif; font-weight:400; font-size:clamp(1.6rem,7vw,2.2rem); color:var(--olive-d)}
 
 .map{margin:1.1rem auto .6rem; width:min(30rem,100%); border:1px solid #d8dcc6; padding:4px; background:#fff}
 .map iframe{width:100%; height:clamp(180px,46vw,240px); border:0; filter:saturate(.85)}
@@ -172,7 +171,7 @@ body{
 .ico{width:1.1em; height:1.1em}
 
 .foot{margin:clamp(2.6rem,9vw,3.6rem) auto 0; padding:1.6rem 1rem 2rem; text-align:center; border-top:1px solid #dfe2d0}
-.brand{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:1.6rem; line-height:1; color:var(--olive-d)}
+.brand{font-family:'Katibeh',serif; font-weight:400; font-size:1.6rem; line-height:1; color:var(--olive-d)}
 .brand__sub{font-size:.7rem; color:var(--muted); letter-spacing:.16em; margin-top:.45em}
 
 .modal__panel{
@@ -181,7 +180,7 @@ body{
 }
 .modal__seal{width:2.6rem;height:2.6rem;margin:0 auto .9rem;border-radius:50%;background:var(--olive-d);
   color:#f6f7ee; display:grid; place-items:center; font-size:1.1rem}
-.modal__guest strong{font-family:'Aref Ruqaa',serif; font-weight:700; font-size:1.5rem; color:var(--olive-d)}
+.modal__guest strong{font-family:'Katibeh',serif; font-weight:400; font-size:1.5rem; color:var(--olive-d)}
 .modal__panel .fine{color:var(--muted)}
 
 @media (min-width:900px){
